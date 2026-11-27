@@ -23,44 +23,44 @@
   ],
   "target": "congestion_pct",
   "model_type": "HistGradientBoostingRegressor",
-  "test_mae": 7.925,
-  "test_r2": 0.3799,
-  "point_holdout_r2": 0.3799,
-  "point_holdout_mae": 7.925,
+  "test_mae": 7.911,
+  "test_r2": 0.3796,
+  "point_holdout_r2": 0.3796,
+  "point_holdout_mae": 7.911,
   "leakfree_eval": true,
-  "training_rows": 534222,
+  "training_rows": 534587,
   "interval": {
     "lower_quantile": 0.1,
     "upper_quantile": 0.9,
     "nominal_coverage": 0.8
   },
-  "empirical_coverage": 0.9055,
+  "empirical_coverage": 0.9067,
   "confidence_interval": {
     "lower_quantile": 0.25,
     "upper_quantile": 0.75
   },
   "conformal_q": 0.0,
-  "confidence_interval_coverage_raw": 0.7787,
-  "confidence_interval_coverage": 0.7787,
+  "confidence_interval_coverage_raw": 0.7842,
+  "confidence_interval_coverage": 0.7842,
   "expected_value_interval": {
-    "ev_q_80": 5.243,
-    "ev_q_50": 1.312,
-    "coverage_80": 0.8333,
-    "coverage_50": 0.458,
-    "buckets": 1476,
-    "ev_ref_width": 15.335,
+    "ev_q_80": 4.104,
+    "ev_q_50": 1.251,
+    "coverage_80": 0.7672,
+    "coverage_50": 0.4563,
+    "buckets": 1486,
+    "ev_ref_width": 15.375,
     "note": "pred +/- ev_q (modulated per-corridor) covers the typical value"
   },
   "width_anchors": {
     "p5": 0.0,
-    "p95": 42.141
+    "p95": 41.543
   },
   "confidence_anchors": {
     "full": 8.0,
     "zero": 45.0
   },
-  "confidence_mean": 71.4,
-  "confidence_pct_high": 55.3,
-  "confidence_mean_per_reading_legacy": 76.0,
+  "confidence_mean": 80.1,
+  "confidence_pct_high": 64.9,
+  "confidence_mean_per_reading_legacy": 76.2,
   "data_source": "City of Austin Bluetooth travel sensors (real)"
 }
